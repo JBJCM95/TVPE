@@ -1,10 +1,11 @@
+
 #EXTM3U
-# Canales principales en el orden solicitado; tvg-chno y prefijo numérico para conservar la numeración.
+# Canales principales
 #EXTINF:-1 tvg-id="WillaxTV.pe@SD" tvg-logo="https://i.imgur.com/bZnDDPH.png" group-title="PRINCIPALES",WILLAX TV
 http://190.93.224.42/WILLAX/index.m3u8
 #EXTINF:-1 tvg-id="Latina.pe@SD" tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="PRINCIPALES",LATINA
 http://190.93.224.42/LATINA/index.m3u8
-#EXTINF:-1 tvg-id="FolkloreTV.pe@SD" tvg-logo="https://i.imgur.com/QdOGJes.png" group-title="PRINCIPALES",FOLKLORE TV (HTTP PRUEBA)
+#EXTINF:-1 tvg-id="FolkloreTV.pe@SD" tvg-logo="https://i.imgur.com/QdOGJes.png" group-title="PRINCIPALES",FOLKLORE TV
 http://play.folkloretv.pe/StreamSD/index.m3u8
 #EXTINF:-1 tvg-id="AmericaTelevision.pe@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/500px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" group-title="PRINCIPALES",AMÉRICA TV
 http://190.93.224.42/AMERICA-TV/index.m3u8
@@ -27,9 +28,10 @@ http://190.93.224.42/RPP/index.m3u8
 #EXTINF:-1 tvg-id="GlobalTV.pe@SD" tvg-logo="https://i.imgur.com/yuEou9C.png" group-title="PRINCIPALES",GLOBAL TV
 http://190.93.224.42/GLOBAL/index.m3u8
 #EXTINF:-1 tvg-id="WEST.pe@SD" tvg-logo="https://aptcperu.org/wp-content/uploads/2026/04/logoMesa-de-trabajo-1-copia-5.png" group-title="PRINCIPALES",WEST
+https://cablered.iptvperu.tv:1936/cablered/west/playlist.m3u8
 #EXTINF:-1 tvg-id="L1Max.pe@SD" tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="PRINCIPALES",L1 MAX
 http://186.33.57.100:8000/play/a2lc/index.m3u8
-https://cablered.iptvperu.tv:1936/cablered/west/playlist.m3u8
+
 # Canales complementarios
 #EXTINF:-1 tvg-id="36TVHuacho.pe@SD" tvg-logo="https://i.imgur.com/F4NZM3s.jpeg" group-title="COMPLEMENTARIOS",36 TV HUACHO
 https://live-evg10.tv360.bitel.com.pe/bitel/36tvSRT/playlist.m3u8
